@@ -1,245 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
-        <head>
-              <meta charset = "UTF-8">
-              <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Portfolio for Tiffini Johnson, a backend-focused software engineer working with Java, Spring Boot, PostgreSQL, Jenkins, AWS, and production validation.">
+        <title>Tiffini Johnson | Software Engineer</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" crossorigin="anonymous">
+        <script src="https://kit.fontawesome.com/954af532e0.js" crossorigin="anonymous"></script>
+        <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,900|Source+Sans+Pro:300,900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" type="text/css" href="css/style.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <h3 id="tiny-logo">[ <strong>TJ</strong> ]</h3>
+            </div>
+            <button class="nav-toggle" aria-label="toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#exp" class="nav__link">Experience</a></li>
+                    <li class="nav__item"><a href="#work" class="nav__link">Work</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                </ul>
+            </nav>
+        </header>
 
-              <title>Tiffini's Portfolio Website</title>
-              <!--1st lnk tries to make sure the page looks the same in all browsers -->
-              <link rel="stylesheet"
-              href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
-              <!--2nd is for social media icon links... -->
-              <link rel="stylesheet"
-              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" crossorigin="anonymous" />
-
-              <script src="https://kit.fontawesome.com/954af532e0.js" crossorigin="anonymous"></script>
-              <!-- Font Links -->
-              <link href="https://fonts.googleapis.com/css?family=Source+Code+Pro:400,900|Source+Sans+Pro:300,900&display=swap" rel="stylesheet">
-              <link rel="preconnect" href="https://fonts.gstatic.com">
-              <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
-              <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
-              <!--link to CSS styles -->
-              <link rel="stylesheet" type="text/css" href="css/style.css">
-
-        </head>
-        <body>
-            <header> <!-- HEADER  -->
-                <div class="logo">
-                    <h3 id="tiny-logo">[ <strong>hOvOt</strong> ]</h3> <!-- <img src="img/tinyOwl.png" alt="" id="logo"> -->
-                </div>
-                <button class="nav-toggle" aria-label="toggle navigation">
-                    <span class="hamburger"></span>
-                </button>
-                <nav class="nav">
-                  <ul class="nav__list">
-                      <li class="nav__item"><a href="#home" class="nav__link">Home</a></li>
-                      <li class="nav__item"><a href="#exp" class="nav__link">My Experience</a></li>
-                      <li class="nav__item"><a href="#about" class="nav__link">About Me</a></li>
-                      <li class="nav__item"><a href="#work" class="nav__link">My Work</a></li>
-                  </ul>
-                </nav>
-            </header> <!-- END OF HEADER  -->
-
-
-            <!--
-            INTRODUCTION SECTION
-            -->
+        <main>
             <section class="intro" id="home">
                 <h1 class="section__title section__title--intro">
-                 Hi, I am <strong>Tiffini Johnson</strong>
+                    Hi, I am <strong>Tiffini Johnson</strong>
                 </h1>
-                <p class="section__subtitle section__subtitle--intro" >Software Engineer <!-- Ceritfied or Developer  --> </p>
-                <img src="img/tinyOwl.png" alt="" class="intro__img" id="intro-photo">
+                <p class="section__subtitle section__subtitle--intro">Backend-focused Software Engineer</p>
+                <img src="img/tinyOwl.png" alt="Tiffini Johnson portfolio logo" class="intro__img" id="intro-photo">
             </section>
 
-
-            <!--
-            My JOURNEY SECTION
-            -->
-            <section class="my-exp" id="exp"> <!-- <section class="my-services" id="services"> -->
-                <h2 class="section__title section__title--exp">My Experience</h2>  <!-- <h2 class="section__title section__title- -services">What I do</h2> -->
-                <div class="exp_elements"> <!-- <div class="services"> -->
-
-
-                    <div class="exp"> <!-- <div class="service"> -->
-                        <h3>Full Stack Development</h3>
+            <section class="my-exp" id="exp">
+                <h2 class="section__title section__title--exp">Engineering Focus</h2>
+                <div class="exp_elements">
+                    <div class="exp">
+                        <h3>Backend APIs & Data</h3>
                         <p>
-                            Since 2019, I have been designing and programming web applications with a strong focus on
-                            backend development. My experience includes building Java-based APIs, developing RESTful
-                            services, working with servlets, and integrating mySQL databases for data persistence and
-                            management. In my current role, I have further expanded my backend skills, gaining hands-on
-                            experience with tools like Gradle, Jenkins, and Node.js, and working across different
-                            architecture styles.
-
-                            On the frontend, I have built projects using React + Vite and Angular, with additional
-                            exposure to Vue. To formalize and deepen my technical knowledge, I completed The Software
-                            Guild’s certification program in Full Stack Web Development, where I created several
-                            full-stack projects connecting user interfaces, server-side functionality, and databases.
-
-
-                        </p>
-                    </div> <!-- close exp div -->
-
-
-                    <div class="exp"> <!-- <div class="service"> -->
-                        <h3>More Languages </h3>
-                        <p>
-                            I am working to build my proficiency in other languages. I have quickly picked up Python,
-                            and I am also working on more advanced projects in Typescript. I continuously work to build
-                            a library of small demo projects (when I have time) to display a few of my capabilities
-                            to employers. My hope is to gain exposure to other types of languages in order to build my
-                            proficiency in problem-solving and code maintenance.
-                        </p>
-                    </div><!-- close exp div -->
-
-                    <div class="exp"> <!-- <div class="service"> -->
-                        <h3>Skills Acquired</h3>
-                        <p>
-                            • Backend Development
-                            • Debugging Techniques
-                            • Spring JDBC
-                            • REST Using Web API
-                            • Common Architecture
-                            • Frontend Development
-                            • HTML5
-                            • CSS
-                            • Javascript
-                            • Typescript
-                            • Object-Oriented Programming
-                            • Data / Class Modeling
-                            • GitHub Actions
-                            • Bootstrap Framework
-                            • Automated Testing
-                            • Test Driven Development
-                            • Agile Development
-
-                        </p>
-                    </div><!-- close exp div -->
-
-                </div> <!-- close journey_elements div  -->
-
-                <a href="#work" class="btn">My Work</a>
-                <a href="resources/TiffiniJohnson_Resume_052725[Current].pdf" target="_blank" class="btn" alt="TiffiniJohnson_Resume_052725[Current].pdf">My Resume</a>
-            </section>
-
-
-            <!--
-            ABOUT ME SECTION
-            -->
-            <section class="about-me" id="about">
-                <h2 class="section__title section__title--about"> Who I am</h2>
-                    <p class="section__subtitle section__subtitle--about"> Efficient. Determined. Ready to Work > </p>
-
-                    <div class="about-me__body">
-                        <p>
-                            I am a Full Stack Software Engineer with a strong foundation in curiosity, adaptability,
-                            and a deep passion for programming and web development. Most recently, I’ve had the
-                            opportunity to contribute to three distinct projects as a Full Stack Engineer, gaining
-                            experience across diverse domains and refining my technical and collaborative skills.
-                            My journey into software began with a background in environmental research and STEM program
-                            coordination, which eventually led me to pursue a full-stack Java certification through
-                            The Software Guild—where I discovered my true passion for software development.
-
-                            My experience includes building and maintaining a healthcare data integration system using
-                            HL7v2 and FHIR standards, as well as contributing to a standardized testing platform and a
-                            content management system for federal grants. These projects reinforced my focus on writing
-                            clean, maintainable code, implementing test automation, and maintaining thorough
-                            documentation—all critical to delivering scalable solutions and enabling effective team
-                            collaboration.
-
-                            In addition to my Java-based full-stack development expertise, I’m actively expanding my
-                            skill set with .NET/C# and Python, both in and outside of work. I enjoy designing and
-                            developing applications independently, but I especially thrive in collaborative environments
-                            that encourage diverse approaches to problem-solving. Prior to my transition into software,
-                            I led initiatives at Delaware State University focused on STEM outreach, student retention,
-                            and academic website management—experiences that honed my leadership, communication, and
-                            cross-functional collaboration skills.
-
-                            I am committed to continuous learning and growth, and I bring not only technical
-                            proficiency but also a people-first mindset to every team I join. With a proven
-                            ability to adapt, lead, and solve complex problems, I’m confident in my ability to
-                            contribute meaningfully to any software engineering team.
-                        </p>
-                        <p>
-                            I have obtained both a Bachelor’s and a Master’s degree in the environmental sciences and
-                            energy and environmental policy. For four years, I served as the program and web coordinator
-                            for the Center for Integrated Biological and Environmental Research at Delaware State
-                            University. During this time, I discovered my passion for web development through my
-                            interactions with the systems I relied on in my day-to-day work. My recent Java certification
-                            allowed me to build on these skills and prove to myself that I am capable of excelling in this field.
-
-                            Additionally, working as a coordinator for a four-year university over the past five years
-                            has prepared me for a range of management tasks, including processing employment and payroll
-                            paperwork, managing vendor relationships, meeting planning and development, and personnel
-                            management. My experience in a college environment has also taught me to quickly adapt to
-                            changes in policy, be responsive to the needs of faculty, staff, and students, and thrive
-                            in both team-based and independent work environments.
-                        </p>
-                        <p>
-                            I have many many many interests beyond coding including reading comics, manga, and books,
-                            playing video games, watching lots of tv and just generally enjoying all sorts of fiction.
-                            I also enjoy cooking and baking (when the time calls for it), and riding my electric scooter.
+                            I build and maintain Java/Spring Boot systems that depend on careful database behavior,
+                            predictable API workflows, and maintainable service code. Recent work has included SQL
+                            root-cause analysis, PostgreSQL validation, Flyway migrations, and shared Java dependency
+                            management.
                         </p>
                     </div>
 
-                    <img src="img/blackTinyOwl.png" alt="a creepy stand" class="about-me__img">
+                    <div class="exp">
+                        <h3>CI/CD & Security</h3>
+                        <p>
+                            I work across Jenkins, Maven, Docker, and OWASP dependency scanning to make build pipelines
+                            easier to inspect and safer to rely on. I like improvements that reduce uncertainty for the
+                            next engineer who has to debug a build, release, or dependency issue.
+                        </p>
+                    </div>
+
+                    <div class="exp">
+                        <h3>Testing & Observability</h3>
+                        <p>
+                            I validate changes with the right level of evidence: regression tests, SQL smoke tests,
+                            JMeter load tests, Jenkins runs, CloudWatch metrics, and Datadog traffic patterns. My goal
+                            is to prove the change works in the path where the risk exists.
+                        </p>
+                    </div>
+                </div>
+
+                <a href="#work" class="btn">Selected Work</a>
+                <a href="resources/TiffiniJohnson_Resume_Updated_080526.pdf" target="_blank" class="btn" rel="noopener">Resume</a>
             </section>
 
-            <!--
-            MY WORK SECTION
-            -->
             <section class="my-work" id="work">
-                <h2 class="section__title section__title--work">My Work</h2>
-                <p class="section__subtitle section__subtitle--work">A selection of my range of work</p>
+                <h2 class="section__title section__title--work">Selected Work</h2>
+                <p class="section__subtitle section__subtitle--work">Backend, testing, and platform work from recent engineering roles</p>
 
-                <div class="portfolio">
-                    <!-- Portfolio item 01 - Java-->
-                    <a href="portfolio-item-java.html" class="portfolio__item" target="_blank">
-                        <img src="img/portfolio-java.png" alt="portfolio placeholder" class="portfolio__img">
-                    </a>
-                    <!-- Portfolio item 02 - Python -->
-                    <a href="https://github.com/tiffinij/python" class="portfolio__item">
-                        <img src="img/portfolio-python.png" alt="python portfolio placeholder" class="portfolio__img">
-                    </a>
-                    <!-- Portfolio item 03 - HTML/CSS/JS -->
-                    <a href="resources/projects/FCC_TributePage/tribute-index.html" class="portfolio__item">
-                        <img src="img/portfolio-html.png" alt="portfolio placeholder" class="portfolio__img">
-                    </a>
-                    <!-- Portfolio item 04 - RPS Demo-->
-                    <a href="resources/projects/RPS/rps_index.html" class="portfolio__item">
-                        <img src="resources/projects/RPS/img/rps_banner_button.png" alt="portfolio placeholder" class="portfolio__img">
-                    </a>
-                    <!-- Portfolio item 05 -->
-                    <a href="https://tiffinij.github.io/open-weather-app/" class="portfolio__item">
-                        <img src="img/portfolio-weather.png" alt="portfolio placeholder" class="portfolio__img">
-                    </a>
-                    <!-- Portfolio item 06 -->
-                    <a href="#work" class="portfolio__item">
-                        <img src="img/portfolio-temp.png" alt="portfolio placeholder" class="portfolio__img">
-                    </a>
+                <div class="case-grid" aria-label="Selected engineering work">
+                    <article class="case-card">
+                        <p class="case-card__eyebrow">Backend Debugging</p>
+                        <h3>Fee Schedule Upload Fix</h3>
+                        <p>
+                            Traced a SQL aggregation bug in a sequential upload workflow, reproduced the failure locally,
+                            added regression coverage, and audited related implementations for the same pattern.
+                        </p>
+                        <ul class="tag-list">
+                            <li>Java</li>
+                            <li>PostgreSQL</li>
+                            <li>JUnit</li>
+                            <li>Root Cause Analysis</li>
+                        </ul>
+                    </article>
 
+                    <article class="case-card">
+                        <p class="case-card__eyebrow">Database & Operations</p>
+                        <h3>Claims-Data Purge Migration</h3>
+                        <p>
+                            Created Flyway migrations and runbook updates for a stored procedure, then validated behavior
+                            in shared environments with SQL smoke tests and controlled data checks.
+                        </p>
+                        <ul class="tag-list">
+                            <li>Flyway</li>
+                            <li>PostgreSQL</li>
+                            <li>SQL</li>
+                            <li>Runbooks</li>
+                        </ul>
+                    </article>
+
+                    <article class="case-card">
+                        <p class="case-card__eyebrow">CI/CD & Security</p>
+                        <h3>OWASP Scan Improvements</h3>
+                        <p>
+                            Moved dependency scanning into fail-fast Jenkins stages, added scheduled scan jobs across
+                            shared components and API repositories, and remediated high-priority dependency findings.
+                        </p>
+                        <ul class="tag-list">
+                            <li>Jenkins</li>
+                            <li>Maven</li>
+                            <li>OWASP</li>
+                            <li>Docker</li>
+                        </ul>
+                    </article>
+
+                    <article class="case-card">
+                        <p class="case-card__eyebrow">Performance Testing</p>
+                        <h3>Production-Like API Load Tests</h3>
+                        <p>
+                            Designed JMeter test coverage from Datadog endpoint distribution and database-derived inputs,
+                            then validated successful request behavior against a shared development environment.
+                        </p>
+                        <ul class="tag-list">
+                            <li>JMeter</li>
+                            <li>Datadog</li>
+                            <li>APIs</li>
+                            <li>Test Data</li>
+                        </ul>
+                    </article>
+
+                    <article class="case-card">
+                        <p class="case-card__eyebrow">Architecture Support</p>
+                        <h3>Container Resource Validation</h3>
+                        <p>
+                            Used CloudWatch production metrics to validate container CPU and memory needs and support an
+                            architecture decision around peak-traffic headroom.
+                        </p>
+                        <ul class="tag-list">
+                            <li>AWS</li>
+                            <li>CloudWatch</li>
+                            <li>ECS</li>
+                            <li>Capacity Planning</li>
+                        </ul>
+                    </article>
+
+                    <article class="case-card">
+                        <p class="case-card__eyebrow">Early Project</p>
+                        <h3>Java Vending Machine</h3>
+                        <p>
+                            A Spring MVC training project that models purchase flow, inventory updates, validation,
+                            change calculation, and server-rendered UI behavior.
+                        </p>
+                        <a href="portfolio-item-java.html" class="case-card__link">View project</a>
+                    </article>
+                </div>
+
+                <div class="early-projects">
+                    <h3>Projects & Practice</h3>
+                    <p>
+                        These projects show a mix of small apps and earlier training work. I keep them here because they
+                        show my learning path, but I lead with backend case studies above.
+                    </p>
+                    <div class="practice-grid" aria-label="Projects and practice">
+                        <a href="portfolio-item-java.html" class="practice-card">
+                            <img src="img/portfolio-java.png" alt="Java project tile">
+                            <span>Java Vending Machine</span>
+                            <small>Spring MVC, MySQL, JUnit</small>
+                        </a>
+                        <a href="https://github.com/tiffinij/python" class="practice-card">
+                            <img src="img/portfolio-python.png" alt="Python project tile">
+                            <span>Python Practice</span>
+                            <small>Exercises and scripting</small>
+                        </a>
+                        <a href="resources/projects/FCC_TributePage/tribute-index.html" class="practice-card">
+                            <img src="img/portfolio-html.png" alt="HTML and CSS project tile">
+                            <span>Tribute Page</span>
+                            <small>HTML, CSS, responsive layout</small>
+                        </a>
+                        <a href="resources/projects/RPS/rps_index.html" class="practice-card">
+                            <img src="resources/projects/RPS/img/rps_banner_button.png" alt="Rock Paper Scissors game tile">
+                            <span>Rock Paper Scissors</span>
+                            <small>JavaScript game logic</small>
+                        </a>
+                        <a href="https://deposits-app.onrender.com" class="practice-card practice-card--app" target="_blank" rel="noopener">
+                            <div class="practice-card__preview" aria-hidden="true">
+                                <span class="deposit-preview__label">Weekly deposit</span>
+                                <strong>$172</strong>
+                                <span class="deposit-preview__status">Saved locally</span>
+                            </div>
+                            <span>Weekly Savings Calculator</span>
+                            <small>JavaScript, PWA, localStorage</small>
+                        </a>
+                        <a href="https://tiffinij.github.io/open-weather-app/" class="practice-card">
+                            <img src="img/portfolio-weather.png" alt="Weather app project tile">
+                            <span>Weather App</span>
+                            <small>API practice project</small>
+                        </a>
+                    </div>
                 </div>
             </section>
 
+            <section class="about-me" id="about">
+                <h2 class="section__title section__title--about">Who I am</h2>
+                <p class="section__subtitle section__subtitle--about">Curious. Careful. Backend-minded.</p>
 
-            <!-- FOOTER -->
-            <footer class="footer">
+                <div class="about-me__body">
+                    <p>
+                        I am a software engineer who likes turning confusing technical problems into clear, tested,
+                        maintainable solutions. My recent work has focused on backend systems, database behavior,
+                        CI/CD pipelines, security scanning, and production-style validation for public-sector healthcare
+                        programs.
+                    </p>
+                    <p>
+                        Before software engineering, I worked in environmental research program coordination and web
+                        content management. That background still shapes how I work: I ask questions, document what I
+                        learn, and care about whether the next person can understand the system after I leave the page.
+                    </p>
+                </div>
 
-                <ul class="social-list">
-                    <li class="social-list__item"><a class="social-list__link"
-                    href="mailto:tiffinij@gmail.com"><i class="far fa-envelope"></i></a></li>
+                <img src="img/blackTinyOwl.png" alt="Black owl portfolio mark" class="about-me__img">
+            </section>
+        </main>
 
-                    <li class="social-list__item"> <a class="social-list__link"
-                    href="https://github.com/tiffinij"><i class="fab fa-github"></i></a></li>
+        <footer class="footer">
+            <ul class="social-list">
+                <li class="social-list__item"><a class="social-list__link" href="mailto:tiffinij@gmail.com" aria-label="Email Tiffini"><i class="far fa-envelope"></i></a></li>
+                <li class="social-list__item"><a class="social-list__link" href="https://github.com/tiffinij" aria-label="Tiffini on GitHub"><i class="fab fa-github"></i></a></li>
+                <li class="social-list__item"><a class="social-list__link" href="https://www.linkedin.com/in/tiffinij21" aria-label="Tiffini on LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+            </ul>
+        </footer>
 
-                    <li class="social-list__item"> <a class="social-list__link"
-                    href="https://www.linkedin.com/in/tiffinij21"><i class="fab fa-linkedin"></i></a></li>
-
-
-                </ul>
-
-            </footer>
-
-            <script src="js/index.js"></script> <!-- brings in js from index.js -->
-        </body>
+        <script src="js/index.js"></script>
+    </body>
 </html>

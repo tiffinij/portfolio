@@ -72,7 +72,7 @@ function game(userChoice) { // RPS logic added in this function
             break;
         case "rp":
         case "ps":
-        case "sp":
+        case "sr":
             lose(userChoice, computerChoice);
             //console.log("USER LOSES 😭");
             break;
